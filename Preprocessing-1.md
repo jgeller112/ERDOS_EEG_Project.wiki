@@ -1,1 +1,1 @@
-Preprocessing using the custon function.
+Preprocessing using the custom function.
